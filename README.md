@@ -1,9 +1,5 @@
 # Deployweb_Firebase
-from pathlib import Path
-
-md = r"""<div align="center">
-
-# 🚀 Deploy HTML ke Firebase Hosting
+# Deploy HTML ke Firebase Hosting
 
 **Panduan praktis deploy website dari Android menggunakan Termux**
 
