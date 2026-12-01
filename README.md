@@ -108,7 +108,7 @@ Untuk melihat project yang tersedia:
 firebase projects:list
 ```
 
-## ⚙️ 5. Hubungkan project dan konfigurasi Hosting
+## b5. Hubungkan project dan konfigurasi Hosting
 
 Pastikan posisi Termux masih di folder website, lalu jalankan:
 
@@ -225,7 +225,7 @@ Periksa hal berikut:
 - Path CSS, JavaScript, dan gambar sesuai dengan struktur folder.
 - File terbaru sudah berhasil di-deploy.
 
-### ❌ Perubahan belum terlihat
+###  Perubahan belum terlihat
 
 - Pastikan terminal menampilkan `Deploy complete!`.
 - Muat ulang halaman browser.
@@ -233,7 +233,7 @@ Periksa hal berikut:
 
 ---
 
-## ⚡ Perintah cepat untuk update
+##  Perintah cepat untuk update
 
 Setelah setup awal selesai, cukup jalankan dua perintah ini setiap kali ingin menerbitkan perubahan:
 
