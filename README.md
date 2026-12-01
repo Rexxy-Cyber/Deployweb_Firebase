@@ -8,9 +8,7 @@
 [![Terminal](https://img.shields.io/badge/Terminal-Termux-000000)](https://termux.dev/)
 
 </div>
-#!/bin/bash
 
-clear
 echo -e "\e[1;36m"
 echo "██████╗ ███████╗██████╗ "
 echo "██╔══██╗██╔════╝██╔══██╗"
@@ -23,6 +21,7 @@ echo -e "\e[1;35m      WEB FIREBASE"
 echo -e "\e[1;32m   HTML / CSS / JS"
 echo -e "\e[1;33m   TERMUX HOSTING"
 echo -e "\e[0m"
+
 ---
 
 ##  Daftar Isi
