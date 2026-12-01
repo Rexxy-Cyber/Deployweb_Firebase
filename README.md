@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Daftar Isi
+##  Daftar Isi
 
 - [1. Persiapan](#-1-persiapan)
 - [2. Beri izin penyimpanan](#-2-beri-izin-penyimpanan)
@@ -23,7 +23,7 @@
 - [8. Menggunakan folder lain](#-8-menggunakan-folder-lain)
 - [9. Troubleshooting](#-9-troubleshooting)
 
-## 🧰 1. Persiapan
+##  1. Persiapan
 
 Siapkan terlebih dahulu:
 
@@ -48,7 +48,7 @@ Internal Storage/
 
 > **Penting — keamanan:** Semua file di folder publik Firebase Hosting dapat diakses pengunjung. Jangan simpan password, private key, token rahasia, file database, atau data pribadi di folder ini. JavaScript yang dikirim ke browser juga dapat dilihat pengunjung.
 
-## 🔓 2. Beri izin penyimpanan
+##  2. Beri izin penyimpanan
 
 Buka Termux, jalankan:
 
@@ -58,7 +58,7 @@ termux-setup-storage
 
 Saat Android menampilkan permintaan izin, tekan **Izinkan**. Langkah ini cukup dilakukan sekali.
 
-## 📂 3. Masuk ke folder website
+##  3. Masuk ke folder website
 
 Untuk folder `Download/website`, jalankan:
 
@@ -86,7 +86,7 @@ ls -la
 
 Pastikan `index.html` dan file website kamu terlihat.
 
-## 🔑 4. Login ke Firebase
+##  4. Login ke Firebase
 
 Jika Firebase CLI belum terpasang, pasang terlebih dahulu:
 
@@ -123,10 +123,10 @@ Pilih konfigurasi berikut:
 | Pilih metode setup | **Use an existing project** |
 | Project Firebase | Pilih project tujuan |
 | Public directory | `.` |
-| Single-page app | `N` untuk website multi-halaman biasa |
-| GitHub automatic builds | `N` jika tidak memakai deploy otomatis |
-| Overwrite `index.html` | `N` agar file asli tetap aman |
-| Install Agent Skills | `N` jika tidak diperlukan |
+| Single-page app | `N` |
+| GitHub automatic builds | `N`  |
+| Overwrite `index.html` | `N`  |
+| Install Agent Skills | `N`  |
 
 **Kenapa public directory diisi `.`?**
 
@@ -146,7 +146,7 @@ website/
 
 **Jangan hapus `firebase.json` dan `.firebaserc`.** Keduanya menyimpan konfigurasi Hosting dan project yang terhubung.
 
-## 🚀 6. Deploy website
+## 6. Deploy website
 
 Jika konfigurasi sudah selesai, jalankan:
 
@@ -164,7 +164,7 @@ Hosting URL: https://PROJECT-ID.web.app
 
 Buka alamat Hosting yang ditampilkan di browser. Ganti `PROJECT-ID` dengan alamat yang benar-benar diberikan Firebase CLI.
 
-## 🔄 7. Update website
+##  7. Update website
 
 Setiap kali ingin memperbarui website yang sudah online:
 
@@ -182,7 +182,7 @@ Selesai. Firebase akan menerbitkan isi folder publik terbaru.
 
 > **Tidak perlu menjalankan `firebase init hosting` setiap kali update.** Inisialisasi cukup dilakukan saat menyiapkan folder tersebut pertama kali.
 
-## 📁 8. Menggunakan folder lain
+##  8. Menggunakan folder lain
 
 Misalnya website baru berada di `Download/website-baru`:
 
@@ -201,9 +201,9 @@ firebase deploy --only hosting
 
 Setiap folder yang ingin dideploy secara terpisah perlu memiliki konfigurasi Firebase sendiri.
 
-## 🛠️ 9. Troubleshooting
+##  9. Troubleshooting
 
-### ❌ `Not in a Firebase app directory`
+###  `Not in a Firebase app directory`
 
 Firebase tidak menemukan `firebase.json` di folder tempat perintah dijalankan.
 
@@ -216,7 +216,7 @@ ls -la
 
 Pastikan `firebase.json` terlihat. Jika belum ada, jalankan `firebase init hosting` dari folder website yang benar.
 
-### ❌ Website menampilkan halaman yang salah
+###  Website menampilkan halaman yang salah
 
 Periksa hal berikut:
 
