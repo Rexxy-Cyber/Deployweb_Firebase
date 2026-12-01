@@ -7,19 +7,20 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
 [![Terminal](https://img.shields.io/badge/Terminal-Termux-000000)](https://termux.dev/)
 
-echo -e "\e[1;33m"
-echo "  ██████╗ ███████╗██████╗ "
-echo "  ██╔══██╗██╔════╝██╔══██╗"
-echo "  ██║  ██║█████╗  ██████╔╝"
-echo "  ██║  ██║██╔══╝  ██╔═══╝ "
-echo "  ██████╔╝███████╗██║     "
-echo "  ╚═════╝ ╚══════╝╚═╝     "
-echo -e "\e[0m"
-echo -e "\e[1;37m╔══════════════════════════════╗\e[0m"
-echo -e "\e[1;37m║\e[0m  \e[1;33m🔥 Deploy Firebase\e[0m          \e[1;37m║\e[0m"
-echo -e "\e[1;37m║\e[0m  \e[0;90mHTML · CSS · JS · Termux\e[0m    \e[1;37m║\e[0m"
-echo -e "\e[1;37m║\e[0m  \e[0;32m● hosting ready\e[0m             \e[1;37m║\e[0m"
-echo -e "\e[1;37m╚══════════════════════════════╝\e[0m"
+```
+  ██████╗ ███████╗██████╗ 
+  ██╔══██╗██╔════╝██╔══██╗
+  ██║  ██║█████╗  ██████╔╝
+  ██║  ██║██╔══╝  ██╔═══╝ 
+  ██████╔╝███████╗██║     
+  ╚═════╝ ╚══════╝╚═╝     
+
+╔══════════════════════════════╗
+║  🔥 Deploy Firebase          ║
+║  HTML · CSS · JS · Termux    ║
+║  ● hosting ready             ║
+╚══════════════════════════════╝
+```
 
 ---
 
